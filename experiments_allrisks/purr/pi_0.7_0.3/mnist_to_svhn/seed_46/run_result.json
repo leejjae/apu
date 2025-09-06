@@ -1,0 +1,8 @@
+{
+  "train_dataset": "mnist",
+  "test_dataset": "svhn",
+  "seed": 46,
+  "best_acc": 0.6766,
+  "best_macro_f1": 0.5006608614179533,
+  "best_auc": 0.517772761904762
+}

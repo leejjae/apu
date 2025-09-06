@@ -1,0 +1,8 @@
+{
+  "train_dataset": "cifar",
+  "test_dataset": "cifarv2",
+  "seed": 43,
+  "best_acc": 0.7002,
+  "best_macro_f1": 0.5662182478746878,
+  "best_auc": 0.6170774285714286
+}

@@ -1,0 +1,8 @@
+{
+  "train_dataset": "mnist",
+  "test_dataset": "usps",
+  "seed": 44,
+  "best_acc": 0.4008,
+  "best_macro_f1": 0.37894265692145607,
+  "best_auc": 0.7757248571428573
+}
